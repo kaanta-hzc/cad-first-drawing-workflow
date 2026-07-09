@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "project_id": "PROJECT-ID",
+  "drawing_id": "DRAWING-ID",
+  "title": "项目名称 - 图纸名称",
+  "drawing_name": "图纸名称",
+  "source_priority": [
+    "客户最新修改意见",
+    "原始 Word/docx",
+    "参考图",
+    "历史版本",
+    "模型推断"
+  ],
+  "cad_engine_policy": {
+    "primary_engine": "FreeCAD",
+    "primary_reason": "负责工程几何、尺寸链、CAD 源文件和可复核输出",
+    "opencad_role": "optional_component_layer",
+    "opencad_note": "只用于参数化部件、设备符号或 feature tree 实验，不作为终图 sheet 主来源"
+  },
+  "sheet": {
+    "size": "A3 landscape",
+    "width_mm": 420,
+    "height_mm": 297,
+    "scale_text": "1:250",
+    "units": "m",
+    "preview_px_per_mm": 5
+  },
+  "geometry": {
+    "overall_width_m": 0,
+    "overall_height_m": 0,
+    "overall_area_m2": 0,
+    "axis_x": {
+      "labels": [],
+      "positions_m": []
+    },
+    "axis_y": {
+      "labels": [],
+      "positions_m": []
+    }
+  },
+  "zones": {},
+  "rooms": [
+    {
+      "id": "R01",
+      "name": "房间名称",
+      "x_m": 0,
+      "y_m": 0,
+      "width_m": 0,
+      "height_m": 0,
+      "zone": "general",
+      "source": "待补充"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "E01",
+      "name": "设备名称",
+      "type": "rect",
+      "x_m": 0,
+      "y_m": 0,
+      "width_m": 0,
+      "height_m": 0,
+      "source": "待补充"
+    }
+  ],
+  "flows": [
+    {
+      "id": "flow_01",
+      "name": "物流/人流/工艺流",
+      "points_m": [],
+      "style": "solid",
+      "source": "待补充"
+    }
+  ],
+  "dimension_rules": {
+    "must_show_overall_size": true,
+    "must_show_axis": true,
+    "must_show_key_room_sizes": true,
+    "must_show_title_block": true
+  },
+  "required_items": {
+    "rooms": [],
+    "equipment": [],
+    "labels": []
+  },
+  "expected_outputs": [
+    "drawing.FCStd",
+    "drawing_model_1_1.dxf",
+    "drawing_sheet.dxf",
+    "drawing_sheet.svg",
+    "drawing_preview.png",
+    "drawing_preview.pdf",
+    "drawing_build_report.json",
+    "drawing_validation.json"
+  ],
+  "assumptions": [],
+  "unresolved_questions": []
+}

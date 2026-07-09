@@ -1,0 +1,10 @@
+{
+  "profile_id": "v20",
+  "display_name": "v20 稳定车间图",
+  "description": "已验证稳定基线：无 hatch、无内部贯穿线、外侧尺寸、轴号圈靠近厂区。",
+  "spec_path": "02_迭代/v20/输入/workshop_layout_spec.json",
+  "style_path": "02_迭代/v20/输入/reference_style_spec.json",
+  "output_dir": "02_迭代/v20/输出",
+  "build_script": "scripts/build_workshop_freecad_v20.py",
+  "validate_script": "scripts/validate_workshop_layout_v20.py"
+}

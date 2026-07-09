@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "drawing_id": "NY18-WORKSHOP-CAD-V20",
+  "title": "日产18吨低糖低脂干噎酸奶工厂设计 - 生产车间布置图",
+  "drawing_name": "车间布置图",
+  "source_priority": [
+    "01_参考资料/原始文件/日产18吨低糖低脂干噎酸奶的工厂设计.docx",
+    "01_参考资料/参考图/需求/生产车间.png",
+    "02_迭代/v20/输入/reference_style_spec.json",
+    "02_迭代/v9/输入/车间布局坐标规划.md",
+    "脚本/draw_workshop_layout_v9.py"
+  ],
+  "cad_engine_policy": {
+    "primary_engine": "FreeCAD",
+    "primary_reason": "负责工程几何、尺寸链、DXF/FCStd源文件和可复核输出",
+    "opencad_role": "optional_component_layer",
+    "opencad_note": "OpenCAD只用于后续参数化部件或符号库实验，不作为终图sheet的唯一依据"
+  },
+  "sheet": {
+    "size": "A3 landscape",
+    "width_mm": 420,
+    "height_mm": 297,
+    "drawing_origin_mm": [48, 86],
+    "scale_mm_per_m": 4.0,
+    "scale_text": "1:250",
+    "preview_px_per_mm": 5
+  },
+  "workshop": {
+    "width_m": 70,
+    "height_m": 40,
+    "area_m2": 2800,
+    "axis_x": {
+      "labels": ["1", "2", "3", "4", "5", "6", "7", "8"],
+      "positions_m": [0, 10, 20, 30, 40, 50, 60, 70]
+    },
+    "axis_y": {
+      "labels": ["A", "B", "C", "D", "E"],
+      "positions_m": [0, 10, 20, 30, 40]
+    }
+  },
+  "zones": {
+    "general": {
+      "label": "一般作业区",
+      "hatch_spacing_mm": null
+    },
+    "quasi": {
+      "label": "准清洁区 30万级",
+      "hatch_spacing_mm": null
+    },
+    "clean": {
+      "label": "清洁区 10万级/局部百级",
+      "hatch_spacing_mm": null
+    }
+  },
+  "rooms": [
+    {"id": "R01", "name": "门厅", "x_m": 0, "y_m": 0, "width_m": 6, "height_m": 8, "zone": "general"},
+    {"id": "R02", "name": "一更", "x_m": 6, "y_m": 0, "width_m": 7, "height_m": 8, "zone": "general"},
+    {"id": "R03", "name": "二更", "x_m": 13, "y_m": 0, "width_m": 7, "height_m": 8, "zone": "general"},
+    {"id": "R04", "name": "风淋室", "x_m": 20, "y_m": 0, "width_m": 6, "height_m": 8, "zone": "general"},
+    {"id": "R05", "name": "洗手消毒", "x_m": 26, "y_m": 0, "width_m": 8, "height_m": 8, "zone": "general"},
+    {"id": "R06", "name": "控制室", "x_m": 34, "y_m": 0, "width_m": 10, "height_m": 8, "zone": "general"},
+    {"id": "R07", "name": "化验室\\n约100m2", "x_m": 44, "y_m": 0, "width_m": 12, "height_m": 8, "zone": "general"},
+    {"id": "R08", "name": "洁净走廊", "x_m": 34, "y_m": 8, "width_m": 22, "height_m": 4, "zone": "quasi"},
+    {"id": "R09", "name": "原料接收区", "x_m": 0, "y_m": 30, "width_m": 12, "height_m": 10, "zone": "general"},
+    {"id": "R10", "name": "辅料拆包\\n缓冲间", "x_m": 0, "y_m": 24, "width_m": 12, "height_m": 6, "zone": "general"},
+    {"id": "R11", "name": "预处理区\\n30万级", "x_m": 0, "y_m": 12, "width_m": 12, "height_m": 12, "zone": "quasi"},
+    {"id": "R12", "name": "配料区\\n30万级", "x_m": 12, "y_m": 12, "width_m": 12, "height_m": 28, "zone": "quasi"},
+    {"id": "R13", "name": "发酵区\\n30万级", "x_m": 24, "y_m": 12, "width_m": 20, "height_m": 18, "zone": "quasi"},
+    {"id": "R14", "name": "CIP间\\n约100m2", "x_m": 24, "y_m": 30, "width_m": 10, "height_m": 10, "zone": "quasi"},
+    {"id": "R15", "name": "干噎成型区\\n30万级", "x_m": 44, "y_m": 12, "width_m": 12, "height_m": 28, "zone": "quasi"},
+    {"id": "R16", "name": "灌装区\\n10万级\\n局部百级", "x_m": 56, "y_m": 8, "width_m": 14, "height_m": 16, "zone": "clean"},
+    {"id": "R17", "name": "包材暂存间", "x_m": 56, "y_m": 24, "width_m": 14, "height_m": 16, "zone": "general"},
+    {"id": "R18", "name": "发酵区北侧\\n30万级", "x_m": 34, "y_m": 30, "width_m": 10, "height_m": 10, "zone": "quasi"}
+  ],
+  "doors": [
+    {"x_m": 3, "y_m": 0, "orientation": "horizontal", "width_m": 1.6},
+    {"x_m": 6, "y_m": 4, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 13, "y_m": 4, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 20, "y_m": 4, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 26, "y_m": 4, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 34, "y_m": 8, "orientation": "horizontal", "width_m": 1.6},
+    {"x_m": 44, "y_m": 8, "orientation": "horizontal", "width_m": 1.6},
+    {"x_m": 12, "y_m": 20, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 24, "y_m": 20, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 44, "y_m": 22, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 56, "y_m": 18, "orientation": "vertical", "width_m": 1.6},
+    {"x_m": 63, "y_m": 24, "orientation": "horizontal", "width_m": 1.6},
+    {"x_m": 34, "y_m": 30, "orientation": "vertical", "width_m": 1.6}
+  ],
+  "equipment": [
+    {"id": "E01", "name": "室外储奶罐", "type": "tank", "x_m": -6, "y_m": 33, "radius_m": 2.0},
+    {"id": "E02", "name": "室外储奶罐", "type": "tank", "x_m": -6, "y_m": 37, "radius_m": 2.0},
+    {"id": "E03", "name": "发酵罐", "type": "tank", "x_m": 29, "y_m": 19, "radius_m": 2.2},
+    {"id": "E04", "name": "发酵罐", "type": "tank", "x_m": 39, "y_m": 19, "radius_m": 2.2},
+    {"id": "E05", "name": "发酵罐", "type": "tank", "x_m": 29, "y_m": 25, "radius_m": 2.2},
+    {"id": "E06", "name": "发酵罐", "type": "tank", "x_m": 39, "y_m": 25, "radius_m": 2.2},
+    {"id": "E07", "name": "CIP罐", "type": "rect", "x_m": 26, "y_m": 35, "width_m": 1.4, "height_m": 3.0},
+    {"id": "E08", "name": "CIP罐", "type": "rect", "x_m": 28.3, "y_m": 35, "width_m": 1.4, "height_m": 3.0},
+    {"id": "E09", "name": "CIP罐", "type": "rect", "x_m": 30.6, "y_m": 35, "width_m": 1.4, "height_m": 3.0},
+    {"id": "E10", "name": "CIP罐", "type": "rect", "x_m": 32.9, "y_m": 35, "width_m": 1.4, "height_m": 3.0},
+    {"id": "E11", "name": "灌装线", "type": "rect", "x_m": 60, "y_m": 15, "width_m": 1.8, "height_m": 4.0},
+    {"id": "E12", "name": "灌装线", "type": "rect", "x_m": 63, "y_m": 15, "width_m": 1.8, "height_m": 4.0},
+    {"id": "E13", "name": "灌装线", "type": "rect", "x_m": 66, "y_m": 15, "width_m": 1.8, "height_m": 4.0}
+  ],
+  "flows": [
+    {
+      "id": "material_main",
+      "name": "原料至成品物流",
+      "points_m": [[-3, 20], [68, 20]],
+      "style": "dashed",
+      "label_start": "原料入口",
+      "label_end": "成品出口"
+    },
+    {
+      "id": "aux_material",
+      "name": "辅料入口",
+      "points_m": [[-3, 27], [0, 27]],
+      "style": "dashed",
+      "label_start": "辅料入口"
+    },
+    {
+      "id": "packaging",
+      "name": "包材入口",
+      "points_m": [[73, 32], [66, 32]],
+      "style": "dashed",
+      "label_start": "包材入口"
+    },
+    {
+      "id": "personnel",
+      "name": "人员净化流线",
+      "points_m": [[3, -2], [3, 4], [9, 4], [16.5, 4], [23, 4], [30, 4], [45, 10]],
+      "style": "solid_blue",
+      "label_start": "人员入口"
+    }
+  ],
+  "required_rooms": [
+    "门厅",
+    "一更",
+    "二更",
+    "风淋室",
+    "洗手消毒",
+    "化验室",
+    "原料接收区",
+    "预处理区",
+    "配料区",
+    "发酵区",
+    "CIP间",
+    "干噎成型区",
+    "灌装区",
+    "包材暂存间"
+  ],
+  "expected_outputs": [
+    "车间布置图_v20_cad.FCStd",
+    "车间布置图_v20_model_1_1.dxf",
+    "车间布置图_v20_sheet_1_250.dxf",
+    "车间布置图_v20_sheet.svg",
+    "车间布置图_v20_preview.png",
+    "车间布置图_v20_preview.pdf",
+    "车间布置图_v20_build_report.json"
+  ]
+}

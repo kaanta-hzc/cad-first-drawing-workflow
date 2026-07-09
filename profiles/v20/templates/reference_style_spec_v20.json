@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "style_id": "reference_workshop_sheet_left_focus_v20",
+  "reference_image": "01_参考资料/参考图/需求/生产车间.png",
+  "goal": "继续清理厂区内部贯穿横竖线，只保留厂区外侧尺寸标注，并把轴号圈向厂区略微收近",
+  "sheet_rules": {
+    "page": "A3 landscape",
+    "border": "外框 + 内框",
+    "main_drawing_position": "左中区域",
+    "equipment_table_position": "不再绘制右侧设备表",
+    "title_block_position": "右下",
+    "dimension_unit": "mm",
+    "axis_style": "圆圈轴号在最外圈，尺寸链在内圈，四周重复",
+    "wall_style": "外墙粗线，内墙中线，门洞带门扇和开启弧",
+    "room_label_style": "房间名置中，必要时多行",
+    "equipment_style": "设备符号旁标序号，不做右侧设备表汇总"
+  },
+  "v20_scope": [
+    "不改 v14 的工程布局坐标",
+    "不把参考图的尺寸或设备数据照搬到本项目",
+    "把版面注意力集中在左侧厂区图",
+    "右侧设备表不作为本轮目标",
+    "只微调 CAD 标注、标题栏、轴号和留白节奏，不重做主体布局",
+    "四边轴号圈和尺寸链的外圈关系保持一致",
+    "房间内部不绘制 hatch 斜线填充",
+    "厂区内部不绘制贯穿横竖轴网线",
+    "外部尺寸标注线只从厂区外墙向外延伸",
+    "轴号圈相对上一版略微靠近厂区"
+  ],
+  "acceptance": [
+    "存在外框和内框",
+    "左侧厂区图占据主视觉",
+    "不存在右侧设备表",
+    "存在参考图风格标题栏",
+    "存在四周圆圈轴号",
+    "存在四周尺寸链且单位为 mm",
+    "四边轴号圈和尺寸链外圈关系一致",
+    "存在门洞、门扇和开启弧",
+    "存在设备编号",
+    "SVG 中不出现 hatch 斜线填充",
+    "SVG 中不出现贯穿厂区的 grid 线",
+    "SVG 中不出现 设备名称 或 台数 表格字段",
+    "保留 FCStd、DXF、SVG、PNG/PDF、build report、validation report"
+  ]
+}
