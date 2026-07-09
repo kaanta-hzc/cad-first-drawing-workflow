@@ -1,48 +1,18 @@
-# CAD-First Drawing Workflow
+# 已并入 jason-workflows
 
-A reusable workflow skeleton for CAD-style engineering drawing delivery.
+这个仓库的内容已经并入总仓库：
 
-This repository is designed for jobs where the client gives Word files, reference images, screenshots, or revision notes, and the final output must be a reviewable engineering drawing rather than a purely decorative image.
+- [`kaanta-hzc/jason-workflows`](https://github.com/kaanta-hzc/jason-workflows)
 
-## What This Repository Includes
+对应的新路径是：
 
-- `core/`: common entry points and workflow runners
-- `profiles/`: versioned drawing profiles
-- `examples/`: public-safe preview examples
-- `checklists/`: acceptance checklists
-- `templates/`: canonical spec templates
-- `skill/`: optional agent skill scaffolding
-- `mcp/`: optional MCP packaging notes
+- [`workflows/cad-first-drawing-workflow`](https://github.com/kaanta-hzc/jason-workflows/tree/main/workflows/cad-first-drawing-workflow)
 
-## Current Default Profile
+建议直接从总仓库进入：
 
-The default reusable profile is `profiles/v20`.
-It preserves a stable set of drawing constraints:
+- [`Jason的工作流`](https://github.com/kaanta-hzc/jason-workflows)
 
-- no hatch lines inside workshop rooms
-- no internal full-span grid lines through the workshop area
-- keep dimensions outside the main boundary
-- keep axis bubbles tighter to the main geometry
-- preserve `FCStd + DXF + SVG + PNG/PDF + build report + validation`
+说明：
 
-## Quick Start
-
-```powershell
-python .\core\scripts\run_profile_from_project_root.py --project-root "<project-root>" --profile v20
-```
-
-## Workflow Rules
-
-1. AI organizes materials and constraints first; it does not decide final drawing details by intuition.
-2. FreeCAD is the final drawing engine.
-3. Validation comes before delivery.
-
-## Public Boundary
-
-This public repository contains only workflow skeletons, templates, and safe examples.
-It does not include private client source materials or non-desensitized delivery files.
-
-## More
-
-- See [INSTALL.md](./INSTALL.md) for setup guidance.
-- See [EXAMPLES.md](./EXAMPLES.md) for example usage.
+- 这个旧仓库保留，主要是为了兼容历史链接
+- 后续更新将以 `jason-workflows` 为主，本仓库不再作为主入口维护
